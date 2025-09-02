@@ -1,0 +1,35 @@
+/* ================= HERO SECTION ================= */
+.hero {
+  background: url('https://picsum.photos/1600/600?fashion') center/cover no-repeat;
+  min-height: 80vh;
+}
+.hero h1, 
+.hero p {
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* ================= PRODUCT CARDS ================= */
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+.card-title {
+  font-weight: bold;
+}
+.card-text {
+  font-size: 0.9rem;
+}
+
+/* ================= RESPONSIVE FIXES ================= */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 60vh;
+    padding: 40px 20px;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
